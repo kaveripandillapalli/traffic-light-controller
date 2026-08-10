@@ -1,0 +1,9 @@
+TRAFFIC LIGHT CONTROLLER SIMULATION OUTPUT
+
+Time=0  | Reset=1 | RED=1 | YELLOW=0 | GREEN=0
+Time=10 | Reset=0 | RED=0 | YELLOW=0 | GREEN=1
+Time=20 | Reset=0 | RED=0 | YELLOW=1 | GREEN=0
+Time=30 | Reset=0 | RED=1 | YELLOW=0 | GREEN=0
+Time=40 | Reset=0 | RED=0 | YELLOW=0 | GREEN=1
+Time=50 | Reset=0 | RED=0 | YELLOW=1 | GREEN=0
+Time=60 | Reset=0 | RED=1 | YELLOW=0 | GREEN=0
